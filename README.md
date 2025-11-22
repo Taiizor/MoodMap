@@ -2,20 +2,6 @@
 
 Mood Map is a casual, globally accessible web game where users share their current mood with a single tap and see the emotional "weather" of the world on a map and in charts.
 
-## Screenshots
-
-### Country Selection
-![Country Picker](https://github.com/user-attachments/assets/82502949-c469-4804-80b4-ecce047f9d78)
-
-### Mood Check-in
-![Mood Check-in](https://github.com/user-attachments/assets/0b7e4bcb-473f-40ce-b7a7-0b73d7a631d8)
-
-### Statistics View
-![Stats View](https://github.com/user-attachments/assets/dcc7b46f-e08b-4d8d-b1f6-0c46469080dd)
-
-### World Map
-![World Map](https://github.com/user-attachments/assets/66eaa01b-c715-4653-8133-dc272d78dda5)
-
 ## Features
 
 - **Simple Mood Check-in**: Users answer "Şu an nasılsın?" (How are you feeling?) with a single emoji selection (5-point scale)
